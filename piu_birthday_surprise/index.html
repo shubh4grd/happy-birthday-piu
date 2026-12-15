@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff8ed">
+<title>For Piu, with a little sunshine 🌻</title>
+<style>
+:root{--ink:#342c2b;--muted:#756a62;--cream:#fff8ed;--rose:#f6e4df;--gold:#d99b3d;--green:#68785c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+button{font:inherit}.wrap{max-width:760px;margin:auto;padding:0 22px}.hero{min-height:92svh;display:grid;place-items:center;text-align:center;padding:54px 20px;position:relative;overflow:hidden;background:radial-gradient(circle at 20% 15%,#f8e7bd 0 5%,transparent 25%),radial-gradient(circle at 85% 75%,#f2d9d4 0 6%,transparent 28%),linear-gradient(145deg,#fffaf2,#f8eee4)}
+.sun{font-size:48px;display:block;animation:float 3s ease-in-out infinite}.eyebrow{font:12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--green)}
+h1{font-size:clamp(48px,11vw,82px);line-height:1.02;font-weight:normal;margin:18px 0 14px;letter-spacing:-2px}h1 em{color:#b87552;font-weight:normal}.hero p{font-size:18px;color:var(--muted);max-width:440px;margin:0 auto 28px}
+.btn{border:0;border-radius:999px;padding:14px 24px;background:var(--ink);color:white;cursor:pointer;box-shadow:0 8px 25px #342c2b20;transition:.2s}.btn:hover{transform:translateY(-2px)}.tiny{font:12px Arial,sans-serif;color:#8b7e72;margin-top:18px}
+section{padding:76px 0}.center{text-align:center}.kicker{font:11px Arial,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:#9b7754}.section-title{font-size:clamp(32px,7vw,46px);font-weight:normal;line-height:1.12;margin:10px 0 18px}.lead{font-size:18px;color:var(--muted);max-width:570px;margin:0 auto}
+.note{background:#fffdf8;border:1px solid #efe5d8;border-radius:24px;padding:28px;box-shadow:0 12px 40px #4d35200a}
+.timeline{display:grid;gap:14px;margin-top:34px}.moment{display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:start;background:#fffdf8;border:1px solid #f0e6d9;border-radius:18px;padding:18px}.moment .ico{font-size:24px}.moment h3{font-size:19px;font-weight:normal;margin:0 0 4px}.moment p{margin:0;color:var(--muted);font-size:15px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}.gallery figure{margin:0;overflow:hidden;border-radius:18px;background:#eee}.gallery img{width:100%;height:100%;display:block;object-fit:cover;min-height:210px}.gallery figure:first-child{grid-row:span 2}.gallery figure:first-child img{height:100%;min-height:430px}.caption{font:12px Arial,sans-serif;color:#8a7a6b;text-align:center;margin-top:10px}
+.faves{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}.chip{border:1px solid #ead9c3;border-radius:99px;padding:9px 14px;background:#fffdf8;font:14px Arial,sans-serif}
+.letter{background:#f6e9df;border-radius:28px;padding:30px 25px;position:relative}.letter p{font-size:17px}.letter .sign{font-size:23px;color:#a56d51;margin-top:22px}
+.music{background:#30342d;color:#fff8ed;border-radius:26px;padding:30px 24px;text-align:center}.music p{color:#e6d9c9}.music .btn{background:#fff8ed;color:#30342d}.player{display:none;margin-top:20px;aspect-ratio:16/9}.player iframe{width:100%;height:100%;border:0;border-radius:14px}
+.footer{text-align:center;padding:52px 20px 65px;color:#8c7b6c;font:12px Arial,sans-serif}.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:10}.piece{position:absolute;top:-20px;width:8px;height:13px;opacity:.9;animation:fall 3.5s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.1}}@keyframes float{50%{transform:translateY(-8px)}}
+@media(max-width:520px){section{padding:58px 0}.gallery{gap:8px}.gallery img{min-height:170px}.gallery figure:first-child img{min-height:348px}.note{padding:22px}.letter{padding:24px 20px}}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div>
+    <span class="sun">🌻</span>
+    <div class="eyebrow">a little something made just for you</div>
+    <h1>Happy 24th,<br><em>Keya.</em></h1>
+    <p>For the girl whose name is Keya, but whose favourite people get to call her Piu. ♡</p>
+    <button class="btn" onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'});confetti()">Open your little surprise ↓</button>
+    <div class="tiny">P.S. Keep scrolling. This is all yours.</div>
+  </div>
+</div>
+
+<main class="wrap">
+<section id="story" class="center">
+  <div class="kicker">a year that brought a lovely surprise</div>
+  <h2 class="section-title">Funny how some people<br>just find their way in.</h2>
+  <p class="lead">We met only this year, but somehow there's already a collection of little moments that I wouldn't trade.</p>
+  <div class="timeline" style="text-align:left">
+    <article class="moment"><div class="ico">🌙</div><div><h3>One early morning on Tinder</h3><p>You said you were going to sleep. I didn't realise you were having a difficult night. I wish I could've understood sooner and made that moment a little lighter.</p></div></article>
+    <article class="moment"><div class="ico">📞</div><div><h3>That first proper phone call</h3><p>We talked for a while, and I remember thinking how cute and innocent you seemed. I was already glad I called.</p></div></article>
+    <article class="moment"><div class="ico">☕</div><div><h3>Our first meeting at Sarovar</h3><p>I was a little nervous, but meeting you felt really nice. One of those simple moments that stays with you.</p></div></article>
+    <article class="moment"><div class="ico">🥟</div><div><h3>The great Kolkata momo exploration</h3><p>So many momo spots explored, and somehow the list keeps growing. More chicken momos, more puchka stops, more stories. Deal?</p></div></article>
+  </div>
+</section>
+
+<section>
+  <div class="center">
+    <div class="kicker">little snapshots</div>
+    <h2 class="section-title">A few versions of<br>my favourite Piu.</h2>
+    <p class="lead">The pretty pictures, the tiny-you picture, and all the lovely moments in between.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="assets/piu-seaside.jpg" alt="Piu by the sea"></figure>
+    <figure><img src="assets/piu-black-outfit.jpg" alt="Piu in a black outfit"></figure>
+    <figure><img src="assets/piu-floral.jpg" alt="Piu smiling softly"></figure>
+    <figure><img src="assets/piu-baby.jpg" alt="Piu as a baby"></figure>
+  </div>
+  <div class="caption">From little Piu to the 24-year-old sunshine. 🌼</div>
+  <div id="memoryVideo" style="display:none;margin-top:18px">
+    <video controls playsinline style="width:100%;border-radius:18px" src="assets/little-memory.mp4"></video>
+    <div class="caption">A tiny memory, saved here just for you.</div>
+  </div>
+  <div class="center" style="margin-top:18px"><button class="btn" style="background:#68785c" onclick="toggleMemory()">A little video memory ▶</button></div>
+</section>
+
+<section class="center">
+  <div class="kicker">the very piu-coded things</div>
+  <h2 class="section-title">A Piu starter pack ♡</h2>
+  <p class="lead">Some of the things that make a day a little more Piu-shaped.</p>
+  <div class="faves">
+    <span class="chip">🥟 Chicken momos</span><span class="chip">🌶️ Puchka</span><span class="chip">🧋 Boba tea</span>
+    <span class="chip">🌸 Blue Orchid</span><span class="chip">🌻 Sunflowers</span><span class="chip">🖤 Black outfits</span>
+    <span class="chip">🎶 Cute singing</span><span class="chip">✈️ Little adventures</span>
+  </div>
+</section>
+
+<section>
+  <div class="letter">
+    <div class="kicker">a note, just for you</div>
+    <h2 class="section-title">Dear Piu,</h2>
+    <p>First of all, happy 24th birthday. I hope this year is gentle with you and brings you a hundred reasons to smile.</p>
+    <p>You are genuinely one of the sweetest people I've met. You're kind, adorable, ridiculously smart, and somehow managing a PhD after already completing two master's degrees. Please take a moment to appreciate how much you've done. I'm proud of you.</p>
+    <p>I love how you guide me when I'm going wrong, how you sing so cutely, your voice, your dress sense, and the way I can say the most random things around you without worrying about being judged. That comfort is rare, and I really value it.</p>
+    <p>And hey, I hope one day you look at yourself with the same kindness you give to everyone else. You don't need to change yourself to deserve good things, care, or love. I hope you never forget that.</p>
+    <p>I know you carry a lot in your heart, especially when it comes to your family. I hope life gives you more reasons to feel reassured, more peaceful days, and the strength to take things one step at a time. You deserve to be looked after, too.</p>
+    <p>You're leaving the city soon, and I wish we had squeezed in one more momo hunt and one evening where I could cook that ridiculously spicy chicken for you. But Kolkata isn't running out of momo spots, so our list can wait for us.</p>
+    <p>Thank you for becoming such a lovely part of my year. I never wanted to hurt you, and I hope I keep learning how to be better to you.</p>
+    <p>Keep being curious, keep travelling, keep singing, keep chasing the things that make you happy. And please keep being your wonderfully simple, silly, brilliant self.</p>
+    <div class="sign">Happy birthday, Piu. 🌻<br>— your Jharkhand wala Dost</div>
+  </div>
+</section>
+
+<section>
+  <div class="music">
+    <div style="font-size:34px">♫</div>
+    <div class="kicker" style="color:#e6c58e">your favourite song</div>
+    <h2 class="section-title" style="margin-bottom:8px">Sawaal</h2>
+    <p>Because some songs deserve their own little moment. Tap below when you're ready. 🎧</p>
+    <button class="btn" onclick="playSong()">Play our birthday soundtrack ♡</button>
+    <div class="player" id="player"><iframe id="song" title="Sawaal by Abhijeet Srivastava" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+    <div class="tiny" style="color:#c9b9a8">Official video · Abhijeet Srivastava, Siddhant Bhosle & Shayra Apoorva</div>
+  </div>
+</section>
+
+<section class="center">
+  <span class="sun">🎂</span>
+  <h2 class="section-title">Here's to 24, Piu!</h2>
+  <p class="lead">More sunflowers. More spontaneous plans. More places to explore. More reasons to laugh until your cheeks hurt.</p>
+  <p style="font-size:22px;color:#b87552;margin-top:24px">You deserve a beautiful year. ♡</p>
+  <button class="btn" onclick="confetti()">One more birthday wish ✨</button>
+</section>
+</main>
+<footer class="footer">Made with care, a little nostalgia, and a lot of momo enthusiasm. 🌻</footer>
+<div class="confetti" id="confetti"></div>
+<script>
+function playSong(){
+ const p=document.getElementById('player');
+ if(!p.dataset.loaded){document.getElementById('song').src='https://www.youtube-nocookie.com/embed/5uEUPOCNazY?autoplay=1&rel=0';p.dataset.loaded='1';}
+ p.style.display='block';p.scrollIntoView({behavior:'smooth',block:'center'});
+}
+function toggleMemory(){const v=document.getElementById('memoryVideo');v.style.display=v.style.display==='block'?'none':'block';if(v.style.display==='block')v.scrollIntoView({behavior:'smooth',block:'center'});}
+function confetti(){
+ const host=document.getElementById('confetti');const colors=['#e7b65b','#d98b78','#9aa77d','#c8a5b7','#f1d7a8'];
+ for(let i=0;i<70;i++){const e=document.createElement('i');e.className='piece';e.style.left=Math.random()*100+'%';e.style.background=colors[i%colors.length];e.style.animationDelay=Math.random()*1.2+'s';e.style.transform='rotate('+Math.random()*180+'deg)';host.appendChild(e);setTimeout(()=>e.remove(),5000);}
+}
+</script>
+</body></html>
